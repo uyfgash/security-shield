@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أمن الشبكات - درع أمني</title>
+    <style>
+        * { 
+            margin: 0; padding: 0; box-sizing: border-box; 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        :root {
+            --primary: #1a365d;
+            --secondary: #2d3748;
+            --accent: #e53e3e;
+            --cyber-blue: #3182ce;
+            --light: #f7fafc;
+        }
+        
+        body { 
+            background: var(--light);
+            color: #2d3748;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        header { 
+            background: var(--primary);
+            color: white;
+            padding: 1rem 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+        
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: white;
+        }
+        
+        .logo span {
+            color: var(--accent);
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            padding: 8px 16px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+        
+        nav a:hover {
+            background: var(--cyber-blue);
+        }
+        
+        .service-detail {
+            padding: 60px 0;
+        }
+        
+        .service-header {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+            border-radius: 0 0 20px 20px;
+        }
+        
+        .service-icon {
+            font-size: 5rem;
+            margin-bottom: 20px;
+        }
+        
+        .service-content {
+            background: white;
+            padding: 50px;
+            margin-top: -30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+        
+        .feature-card {
+            background: var(--light);
+            padding: 25px;
+            border-radius: 10px;
+            border-right: 4px solid var(--cyber-blue);
+        }
+        
+        .pricing {
+            background: linear-gradient(135deg, var(--primary), var(--cyber-blue));
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        
+        .btn {
+            background: var(--accent);
+            color: white;
+            padding: 15px 40px;
+            text-decoration: none;
+            border-radius: 8px;
+            display: inline-block;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 1.1rem;
+        }
+        
+        .btn:hover {
+            background: #c53030;
+            transform: translateY(-2px);
+        }
+        
+        footer {
+            background: var(--secondary);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-container">
+            <div class="logo">🛡️ درع <span>أمني</span></div>
+            <nav>
+                <a href="index.html">الرئيسية</a>
+                <a href="services.html">خدماتنا</a>
+                <a href="contact.html">اتصل بنا</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="service-detail">
+        <div class="container">
+            <div class="service-header">
+                <div class="service-icon">🔒</div>
+                <h1>أمن الشبكات</h1>
+                <p>حماية شاملة لبنيتك التحتية الشبكية من التهديدات الإلكترونية</p>
+            </div>
+            
+            <div class="service-content">
+                <h2>نظرة عامة على الخدمة</h2>
+                <p>نقدم حلولاً متكاملة لأمن الشبكات تحمي مؤسستك من أحدث التهديدات الإلكترونية. نستخدم تقنيات متطورة ونهجاً استباقياً لضمان أقصى درجات الحماية لشبكتك.</p>
+                
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <h3>🛡️ جدران الحماية</h3>
+                        <p>جدران حماية ذكية تراقب وتحلل حركة الشبكة لمنع الهجمات</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h3>📡 أمن الشبكات اللاسلكية</h3>
+                        <p>تأمين كامل للشبكات اللاسلكية ضد الاختراق والتنصت</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h3>👁️ مراقبة مستمرة</h3>
+                        <p>مراقبة على مدار الساعة لاكتشاف الأنشطة المشبوهة</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h3>🛡️ حماية من DDoS</h3>
+                        <p>حماية متقدمة من هجمات حجب الخدمة الموزعة</p>
+                    </div>
+                </div>
+                
+                <div class="pricing">
+                    <h2>باقات الأسعار</h2>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 30px;">
+                        <div style="background: rgba(255,255,255,0.1); padding: 20px; border-radius: 10px;">
+                            <h3>الباقة الأساسية</h3>
+                            <p style="font-size: 2rem; margin: 15px 0;">$5,000 ريال/شهر</p>
+                            <p>مناسبة للشركات الصغيرة</p>
+                        </div>
+                        
+                        <div style="background: rgba(255,255,255,0.2); padding: 20px; border-radius: 10px;">
+                            <h3>الباقة المتقدمة</h3>
+                            <p style="font-size: 2rem; margin: 15px 0;">$8,000 ريال/شهر</p>
+                            <p>مناسبة للشركات المتوسطة</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div style="text-align: center; margin-top: 40px;">
+                    <a href="contact.html" class="btn">اطلب الخدمة الآن</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>© 2025 درع أمني - جميع الحقوق محفوظة</p>
+        </div>
+    </footer>
+</body>
+</html>

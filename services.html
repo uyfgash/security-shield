@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خدماتنا - درع أمني</title>
+    <style>
+        * { 
+            margin: 0; padding: 0; box-sizing: border-box; 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        :root {
+            --primary: #1a365d;
+            --secondary: #2d3748;
+            --accent: #e53e3e;
+            --cyber-blue: #3182ce;
+            --light: #f7fafc;
+        }
+        
+        body { 
+            background: var(--light);
+            color: #2d3748;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        header { 
+            background: var(--primary);
+            color: white;
+            padding: 1rem 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+        
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: white;
+        }
+        
+        .logo span {
+            color: var(--accent);
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            padding: 8px 16px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+        
+        nav a:hover {
+            background: var(--cyber-blue);
+        }
+        
+        .page-header {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+        
+        .btn {
+            background: var(--accent);
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            display: inline-block;
+            margin: 10px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+        
+        .btn:hover {
+            background: #c53030;
+            transform: translateY(-2px);
+        }
+        
+        .services {
+            padding: 80px 0;
+            background: white;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+        }
+        
+        .service-card {
+            background: var(--light);
+            padding: 40px 30px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            border-left: 4px solid var(--cyber-blue);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+        }
+        
+        .service-icon {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            color: var(--cyber-blue);
+        }
+        
+        .service-features {
+            text-align: right;
+            margin: 20px 0;
+        }
+        
+        .service-features li {
+            padding: 5px 0;
+            list-style: none;
+        }
+        
+        .service-features li:before {
+            content: "✅ ";
+        }
+        
+        footer {
+            background: var(--secondary);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-container">
+            <div class="logo">🛡️ درع <span>أمني</span></div>
+            <nav>
+                <a href="index.html">الرئيسية</a>
+                <a href="services.html">خدماتنا</a>
+                <a href="contact.html">اتصل بنا</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <div class="container">
+            <h1>خدماتنا الأمنية</h1>
+            <p>اكتشف مجموعة خدماتنا الشاملة في مجال الأمن السيبراني</p>
+        </div>
+    </div>
+
+    <section class="services">
+        <div class="container">
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🔒</div>
+                    <h3>أمن الشبكات</h3>
+                    <p>حماية شاملة للشبكات من الاختراقات والهجمات الإلكترونية</p>
+                    
+                    <ul class="service-features">
+                        <li>جدران حماية متطورة</li>
+                        <li>أنظمة كشف التسلل</li>
+                        <li>تأمين الشبكات اللاسلكية</li>
+                        <li>مراقبة مستمرة 24/7</li>
+                    </ul>
+                    
+                    <a href="network-security.html" class="btn">تفاصيل الخدمة</a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🛡️</div>
+                    <h3>استجابة للحوادث</h3>
+                    <p>فرق طوارئ متخصصة للتعامل مع الحوادث الأمنية فور حدوثها</p>
+                    
+                    <ul class="service-features">
+                        <li>استجابة خلال 30 دقيقة</li>
+                        <li>تحليل شامل للحوادث</li>
+                        <li>استعادة البيانات</li>
+                        <li>تقارير مفصلة</li>
+                    </ul>
+                    
+                    <a href="incident-response.html" class="btn">تفاصيل الخدمة</a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🔍</div>
+                    <h3>اختبار الاختراق</h3>
+                    <p>اكتشاف الثغرات الأمنية قبل أن يستغلها المخترقون</p>
+                    
+                    <ul class="service-features">
+                        <li>اختبارات شاملة</li>
+                        <li>محاكاة هجمات حقيقية</li>
+                        <li>تقرير مفصل</li>
+                        <li>شهادات معتمدة</li>
+                    </ul>
+                    
+                    <a href="penetration-testing.html" class="btn">تفاصيل الخدمة</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>© 2025 درع أمني - جميع الحقوق محفوظة</p>
+        </div>
+    </footer>
+</body>
+</html>
